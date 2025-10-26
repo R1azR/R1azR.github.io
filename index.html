@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S.M. Riaz Rahman Antu | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <div class="animated-bg"></div>
+
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <img src="./IMG_7569.jpg" alt="Profile Picture" class="profile-img" />
+      <h2>S.M. Riaz Rahman Antu</h2>
+      <h4>AI Engineer</h4>
+
+      <nav class="nav-menu">
+        <button class="nav-btn active" data-section="home">🏠 Home</button>
+        <button class="nav-btn" data-section="projects">💻 Projects</button>
+        <button class="nav-btn" data-section="personal">👤 Personal Info</button>
+        <button class="nav-btn" data-section="contact">📞 Contact</button>
+      </nav>
+
+      <div class="social-media">
+        <a href="#"><i class="bx bxl-facebook"></i></a>
+        <a href="#"><i class="bx bxl-linkedin"></i></a>
+        <a href="#"><i class="bx bxl-github"></i></a>
+        <a href="#"><i class="bx bxl-twitter"></i></a>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main-content">
+      <!-- Home -->
+      <section id="home" class="content-section active">
+        <h1>Welcome to My Portfolio</h1>
+        <p id="typing-text"></p>
+        <div class="stats">
+          <div class="stat">
+            <h2>5+</h2>
+            <p>Projects</p>
+          </div>
+          <div class="stat">
+            <h2>2+</h2>
+            <p>Years Experience</p>
+          </div>
+          <div class="stat">
+            <h2>3</h2>
+            <p>Research Works</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="content-section">
+        <h1>My Projects</h1>
+        <div class="project-list">
+          <div class="project-card">
+            <h3>Bangla Sentiment Analyzer</h3>
+            <p>Fine-tuned BanglaBERT for sentiment analysis (3-label classification).</p>
+            <span class="tag">NLP</span>
+          </div>
+          <div class="project-card">
+            <h3>Suspicious Text Detector</h3>
+            <p>MuRIL-based classifier with 92% accuracy for detecting harmful text.</p>
+            <span class="tag">LLM</span>
+          </div>
+          <div class="project-card">
+            <h3>Depth Map Estimation</h3>
+            <p>Computer vision project using stereo vision and OpenCV.</p>
+            <span class="tag">CV</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Personal Info -->
+      <section id="personal" class="content-section personal-section">
+        <h1>Personal Information</h1>
+        <p id="personal-typing-text" class="personal-dynamic-text"></p>
+
+        <div class="info-card">
+          <ul class="info-list">
+            <li><strong>Full Name:</strong> S.M. Riaz Rahman Antu</li>
+            <li><strong>Email:</strong> riazrahmanantu@gmail.com</li>
+            <li><strong>Location:</strong> Dhaka, Bangladesh</li>
+            <li><strong>Field:</strong> Machine Learning, AI, NLP, Data Science</li>
+            <li><strong>Education:</strong> B.Sc. in Computer Science and Engineering</li>
+            <li><strong>Languages:</strong> English, Bengali</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="content-section">
+        <h1>Contact Me</h1>
+        <form id="contact-form">
+          <input type="text" id="name" placeholder="Your Name" required />
+          <input type="email" id="email" placeholder="Your Email" required />
+          <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="form-status"></p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
